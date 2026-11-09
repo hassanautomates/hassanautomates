@@ -10,10 +10,10 @@ Senior SDET. I build automation frameworks from scratch, own release quality acr
 - **Agentic engineering:** Claude Code, Codex and MCP in day-to-day automation work
 
 **Featured**
+- [ai-workflow-testing](https://github.com/hassanautomates/ai-workflow-testing): testing workflows that contain AI steps. Across 20 random model seeds the suite passed all 20 runs where a fixture-based baseline failed all 20, and it caught all five injected engine bugs.
 - [ai-chat-testing-playwright](https://github.com/hassanautomates/ai-chat-testing-playwright): Playwright + TypeScript suite for a streaming, non-deterministic AI chat. Waits for a stable end state and asserts invariants, never wording.
 
 <!-- Add as each repo goes public:
-- [ai-workflow-testing](https://github.com/hassanautomates/ai-workflow-testing): testing workflows that contain AI steps. Mirror what's deterministic, taint what isn't.
 - [playwright-test-patterns](https://github.com/hassanautomates/playwright-test-patterns): runnable web test automation patterns in Playwright + TypeScript.
 - [mobile-test-patterns](https://github.com/hassanautomates/mobile-test-patterns): runnable mobile test automation patterns in WebdriverIO + Appium.
 -->
